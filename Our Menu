@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aesha Catering Service Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Baloo 2', cursive;
+      background: linear-gradient(to right, #FFE5B4, #FFDAB9);
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #D35400;
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      margin: 5px 0;
+      font-size: 1em;
+    }
+    .menu-container {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+    }
+    th, td {
+      border: 1px solid #B03A2E;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: #F39C12;
+      color: white;
+    }
+    td {
+      background-color: #FFF3E0;
+    }
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #117A65;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍲 Aesha Catering Service</h1>
+    <p>Oakville, ON | 📞 +1 548 333 4393 | ✉️ sagarpatel9050@gmail.com</p>
+    <p>✨ Freshly cooked • Flexible plans • Fair pricing ✨</p>
+  </header>
+  <div class="menu-container">
+    <table>
+      <tr>
+        <th>Product #</th>
+        <th>Name</th>
+        <th>Description</th>
+        <th>Price</th>
+      </tr>
+      <tr><td>Meal 11</td><td>Basic Meal</td><td>1 Sabji, 4 Roti/Bhakhri/Paratha, Salad</td><td>$10.00</td></tr>
+      <tr><td>Meal 21</td><td>Full Meal</td><td>1 Sabji, 4 Roti/Bhakhri, Dal, Rice, Salad</td><td>$13.00</td></tr>
+      <tr><td>Meal 31</td><td>Special Meal</td><td>1 Sabji, 4 Roti/Bhakhri, Dal, Rice, Salad, Papad, Chass, Pickle</td><td>$15.00</td></tr>
+      <tr><td>Meal 41</td><td>Sev Usal</td><td>2 Bun, Sev, Usal, Salad, Tari</td><td>$10.00</td></tr>
+      <tr><td>Meal 42</td><td>Vada Pav</td><td>2 pcs Vada Pav, Fried Mirchi, Chutney</td><td>$10.00</td></tr>
+      <tr><td>Meal 43</td><td>Pani Puri</td><td>Half Box puri, hot/cold stuffing, Paani</td><td>$10.00</td></tr>
+      <tr><td>Meal 44</td><td>Veg Chinese Noodles</td><td>Veg noodles</td><td>$10.00</td></tr>
+      <tr><td>Meal 45</td><td>Idly</td><td>5 pcs Idly with Sambhar and Chutney</td><td>$10.00</td></tr>
+      <tr><td>Meal 46</td><td>Dosa</td><td>2 pcs Dosa with Sambhar and Chutney</td><td>$12.00</td></tr>
+      <tr><td>Meal 47</td><td>Veg Puff</td><td>3 pcs Puff with Potato stuffing, ketchup</td><td>$10.00</td></tr>
+      <tr><td>Meal 48</td><td>Pav Bhaji</td><td>3 pcs Pav, Bhaji, Salad</td><td>$12.00</td></tr>
+      <tr><td>Meal 49</td><td>Egg Dish</td><td>Anda Ghotala(4 Eggs) / Boil Tikka(4 Eggs)</td><td>$12.00</td></tr>
+    </table>
+  </div>
+  <div class="footer">
+    Cancel anytime (1 week notice) • Healthy oils • Homestyle taste
+  </div>
+</body>
+</html>
